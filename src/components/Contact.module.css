@@ -6,11 +6,144 @@
   margin-bottom: 28px;
 }
 
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
 .links {
   display: flex;
   flex-direction: column;
   gap: 8px;
   max-width: 420px;
+}
+
+.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 12px 22px;
+  background: var(--neon);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.whatsapp:hover {
+  opacity: 0.85;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  border: 1px solid rgba(0, 255, 180, 0.15);
+  background: rgba(0, 255, 180, 0.02);
+}
+
+.formTitle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--neon);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field span {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: rgba(226, 232, 240, 0.5);
+  text-transform: uppercase;
+}
+
+.field input,
+.field textarea {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--text-primary);
+  background: rgba(8, 11, 20, 0.6);
+  border: 1px solid rgba(0, 255, 180, 0.15);
+  padding: 10px 12px;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--neon);
+}
+
+.field textarea::placeholder {
+  color: rgba(226, 232, 240, 0.25);
+}
+
+.honey {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.submit {
+  align-self: flex-start;
+  padding: 11px 26px;
+  background: transparent;
+  border: 1px solid var(--neon);
+  color: var(--neon);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  transition: background 0.2s;
+}
+
+.submit:hover:not(:disabled) {
+  background: rgba(0, 255, 180, 0.1);
+}
+
+.submit:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.error {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: #ff6b8b;
+}
+
+.sent {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.again {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--neon);
+  border-bottom: 1px dashed rgba(0, 255, 180, 0.45);
 }
 
 .link {
@@ -62,6 +195,13 @@
   font-size: 10px;
   color: rgba(226, 232, 240, 0.18);
   letter-spacing: 0.06em;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
 }
 
 @media (max-width: 640px) {

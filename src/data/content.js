@@ -23,6 +23,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/felixdoura/",
   instagram: "https://www.instagram.com/felixdoura.dev/",
   x: "https://x.com/felixdouradev",
+  whatsapp: "5491132082425",
   portfolio: "https://felixdoura.github.io",
   roles: [
     "Tech Lead",
@@ -100,7 +101,7 @@ export const timeline = [
   {
     period: { en: "2022 — now", es: "2022 — hoy" },
     role: { en: "Full Stack Developer & Tech Lead", es: "Desarrollador Full Stack y Líder Técnico" },
-    org: "Freelance / Dynova",
+    org: "Freelance",
   },
   {
     period: "2024 — 2026",
@@ -131,7 +132,15 @@ export const timeline = [
 
 // GitHub repos shown under "All repos". Only these names appear, in this
 // order. Set to null to show every public repo.
-export const repoAllowlist = null;
+export const repoAllowlist = [
+  "space-shooter",
+  "museum-card-collector",
+  "BaseDeDatos1-Mascotas",
+  "tp-practicaprofesional-2",
+  "cs50-spaceship-finalproject",
+  "pokedex-react",
+  "honkycaps-dashboard",
+];
 
 // Featured projects. `type` must be one of the keys in ui.projectTypes.
 // `decision` is the one interesting call behind the project.

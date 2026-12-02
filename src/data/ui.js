@@ -49,6 +49,20 @@ export const ui = {
     contact: {
       intro: "Have a project in mind, or a team that needs a tech lead?",
       cta: "Let's talk.",
+      whatsapp: "Message me on WhatsApp",
+      waText: "Hi Felix! I saw your portfolio and I'd like to talk about a project.",
+      form: {
+        title: "Send me a message",
+        name: "Full name",
+        email: "Email",
+        message: "What do you need?",
+        placeholder: "Tell me about your project or idea…",
+        send: "Send message",
+        sending: "Sending…",
+        sent: "Thanks! Your message is on its way. I'll get back to you soon.",
+        again: "send another message",
+        error: "The message couldn't be sent. Please try again or write to me by email or WhatsApp.",
+      },
       builtWith: "built with React · GitHub Pages",
     },
     cvPage: {
@@ -118,6 +132,20 @@ export const ui = {
     contact: {
       intro: "¿Tenés un proyecto en mente o un equipo que necesita un líder técnico?",
       cta: "Hablemos.",
+      whatsapp: "Escribime por WhatsApp",
+      waText: "¡Hola Felix! Vi tu portfolio y me gustaría hablar de un proyecto.",
+      form: {
+        title: "Mandame un mensaje",
+        name: "Nombre y apellido",
+        email: "Email",
+        message: "¿Qué necesitás?",
+        placeholder: "Contame sobre tu proyecto o tu idea…",
+        send: "Enviar mensaje",
+        sending: "Enviando…",
+        sent: "¡Gracias! Tu mensaje ya está en camino. Te respondo a la brevedad.",
+        again: "enviar otro mensaje",
+        error: "No se pudo enviar el mensaje. Probá de nuevo o escribime por email o WhatsApp.",
+      },
       builtWith: "hecho con React · GitHub Pages",
     },
     cvPage: {
