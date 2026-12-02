@@ -173,6 +173,11 @@
 
 .featured {
   padding: 20px 22px;
+  /* All featured cards share the same rows (header, name, description,
+     decision, tags), so every block lines up across cards. */
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
   gap: 10px;
 }
 
@@ -194,7 +199,6 @@
   border-left: 2px solid rgba(0, 255, 180, 0.45);
   padding: 6px 0 6px 12px;
   margin: 4px 0;
-  flex: 1;
 }
 
 .decisionLabel {

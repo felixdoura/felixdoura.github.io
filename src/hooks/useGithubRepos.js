@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-export function useGithubRepos(username) {
+export function useGithubRepos(username, allowlist = null) {
   const [repos, setRepos] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -16,7 +16,11 @@ export function useGithubRepos(username) {
         const filtered = data
           .filter((r) => !r.fork && r.name !== username && r.name !== `${username}.github.io`)
           .sort((a, b) => (b.stargazers_count - a.stargazers_count) || new Date(b.updated_at) - new Date(a.updated_at));
-        setRepos(filtered);
+        setRepos(
+          allowlist
+            ? allowlist.map((name) => filtered.find((r) => r.name === name)).filter(Boolean)
+            : filtered
+        );
       } catch (err) {
         setError(err.message);
       } finally {
@@ -24,7 +28,7 @@ export function useGithubRepos(username) {
       }
     }
     fetchRepos();
-  }, [username]);
+  }, [username, allowlist]);
 
   return { repos, loading, error };
 }

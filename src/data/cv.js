@@ -87,7 +87,7 @@ export const cv = {
     other: [
       {
         role: "Fundador y Gerente General",
-        org: "Emprendimiento gastronómico propio – Buenos Aires",
+        org: "Emprendimiento gastronómico – Buenos Aires",
         dates: "Oct 2020 – Mar 2023",
         text: "Fundé y gestioné un local gastronómico: operación diaria, compras y proveedores, control de stock y costos, atención al cliente y coordinación del equipo.",
       },
@@ -193,7 +193,7 @@ export const cv = {
     other: [
       {
         role: "Founder & General Manager",
-        org: "Own food & beverage business – Buenos Aires",
+        org: "Food & beverage business – Buenos Aires",
         dates: "Oct 2020 – Mar 2023",
         text: "Founded and ran a food & beverage business: daily operations, purchasing and suppliers, inventory and cost control, customer service and team coordination.",
       },

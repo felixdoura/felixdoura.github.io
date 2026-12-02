@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { projects as featured, personal } from "../data/content";
+import { projects as featured, personal, repoAllowlist } from "../data/content";
 import { useGithubRepos } from "../hooks/useGithubRepos";
 import { useLang } from "../i18n";
 import styles from "./Section.module.css";
@@ -108,7 +108,7 @@ function RepoCard({ repo }) {
 export default function Projects({ onPlay }) {
   const [filter, setFilter] = useState("all");
   const [showAll, setShowAll] = useState(false);
-  const { repos, loading, error } = useGithubRepos(personal.handle);
+  const { repos, loading, error } = useGithubRepos(personal.handle, repoAllowlist);
   const { t } = useLang();
 
   const filteredRepos = repos.filter((r) => {

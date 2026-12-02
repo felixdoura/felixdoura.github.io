@@ -6,12 +6,12 @@ export const personal = {
   lastName: "Doura",
   handle: "felixdoura",
   tagline: {
-    en: "I build software people use and play —",
-    es: "Construyo software que la gente usa y juega —",
+    en: "Full stack developer and software architect.",
+    es: "Desarrollador full stack y arquitecto de software.",
   },
   taglineSub: {
-    en: "from web platforms to game worlds.",
-    es: "desde plataformas web hasta mundos de juego.",
+    en: "Software engineering solutions, from architecture to production.",
+    es: "Soluciones de ingeniería informática, de la arquitectura a producción.",
   },
   status: {
     en: "open to new projects and opportunities",
@@ -35,10 +35,10 @@ export const personal = {
 // "How I work": short principles, each backed by something real.
 export const principles = [
   {
-    title: { en: "Understand before automating", es: "Entender antes de automatizar" },
+    title: { en: "Design before code", es: "Diseñar antes de programar" },
     text: {
-      en: "Before writing code I look at how users solve the problem today. That's how a billing integration ended up importing existing certificates instead of forcing new ones.",
-      es: "Antes de escribir código miro cómo resuelve hoy el problema el usuario. Así una integración de facturación terminó importando certificados existentes en lugar de obligar a generar nuevos.",
+      en: "I put the emphasis on architecture: diagrams, data models and thinking through how the app should be built before writing the first line of code.",
+      es: "Hago hincapié en la arquitectura: diagramas, modelos de datos y pensar cómo construir la aplicación antes de escribir la primera línea de código.",
     },
   },
   {
@@ -49,17 +49,17 @@ export const principles = [
     },
   },
   {
-    title: { en: "Tested before production", es: "Probado antes de producción" },
+    title: { en: "One environment per stage", es: "Un entorno para cada etapa" },
     text: {
-      en: "Every project gets a separate staging environment with mock data and payments. Clients approve each release there before it goes live.",
-      es: "Cada proyecto tiene un entorno de pruebas con datos y pagos simulados. El cliente aprueba cada versión ahí antes de que salga a producción.",
+      en: "I work with separate environments: development, QA testing, user acceptance with the client and, last, production. Nothing reaches users without going through each one.",
+      es: "Trabajo con entornos separados: desarrollo, pruebas de QA, homologación con el cliente y, por último, producción. Nada llega a los usuarios sin pasar por cada uno.",
     },
   },
   {
-    title: { en: "Traceable by design", es: "Trazable desde el diseño" },
+    title: { en: "Order makes problems visible", es: "El orden hace visibles los problemas" },
     text: {
-      en: "Data you can audit: state is derived from its history, so when a number doesn't add up you know exactly why.",
-      es: "Datos que se pueden auditar: el estado se calcula a partir de su historial, así cuando un número no cierra se sabe exactamente por qué.",
+      en: "A well-organized codebase makes pain points easy to spot. When something fails, a bug is found and fixed much faster.",
+      es: "Un desarrollo ordenado permite encontrar rápido los puntos de dolor. Cuando algo falla, un bug se encuentra y se resuelve mucho más fácil.",
     },
   },
 ];
@@ -67,23 +67,27 @@ export const principles = [
 export const skills = [
   {
     name: "Frontend",
-    items: ["JavaScript", "TypeScript", "React", "Vite", "HTML / CSS"],
+    items: ["JavaScript", "TypeScript", "React", "Vite", "Zustand", "Zod", "HTML / CSS"],
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express", "Python", "REST APIs", "Serverless"],
+    items: ["Node.js", "Express", "Python", "Flask", "REST APIs", "JWT", "Serverless"],
   },
   {
     name: { en: "Data", es: "Datos" },
-    items: ["PostgreSQL", "MySQL", "MongoDB", "Prisma", "Supabase"],
+    items: ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "Prisma", "Supabase", "DBeaver"],
   },
   {
     name: { en: "Integrations & DevOps", es: "Integraciones y DevOps" },
-    items: ["Mercado Pago", "ARCA", "GitHub Actions", "Netlify", "CI/CD"],
+    items: ["Mercado Pago", "ARCA", "MuleSoft", "Resend", "GitHub Actions", "Netlify", "Railway", "CI/CD"],
   },
   {
     name: { en: "Product & delivery", es: "Producto y gestión" },
-    items: ["Scrum", "Roadmaps", "Backlog", { en: "Estimation", es: "Estimación" }, "QA"],
+    items: ["Scrum", "Jira", "Roadmaps", "Backlog", { en: "Estimation", es: "Estimación" }, "QA", "UML", "draw.io"],
+  },
+  {
+    name: { en: "AI", es: "IA" },
+    items: ["Claude", "GitHub Copilot", { en: "Process automation", es: "Automatización de procesos" }],
   },
   {
     name: { en: "Game dev", es: "Videojuegos" },
@@ -106,12 +110,17 @@ export const timeline = [
   {
     period: "2023",
     role: "Frontend Developer",
-    org: "GAOTek · Alarmas & Seguridad",
+    org: "Alarmas & Seguridad",
+  },
+  {
+    period: "2023",
+    role: "Frontend Developer",
+    org: "GAOTek",
   },
   {
     period: "2020 — 2023",
-    role: { en: "Founder", es: "Fundador" },
-    org: { en: "Own food & beverage business", es: "Emprendimiento gastronómico propio" },
+    role: { en: "Founder & General Manager", es: "Fundador y Gerente General" },
+    org: { en: "Food & beverage business", es: "Emprendimiento gastronómico" },
   },
   {
     period: "2017 — 2020",
@@ -119,6 +128,10 @@ export const timeline = [
     org: "Work & Fun Ltd.",
   },
 ];
+
+// GitHub repos shown under "All repos". Only these names appear, in this
+// order. Set to null to show every public repo.
+export const repoAllowlist = null;
 
 // Featured projects. `type` must be one of the keys in ui.projectTypes.
 // `decision` is the one interesting call behind the project.
@@ -156,7 +169,7 @@ export const projects = [
   },
   {
     type: "gamedev",
-    name: "Felix Starship",
+    name: "Starship",
     description: {
       en: "A playable space shooter made with LÖVE2D in Lua, published on Itch.io.",
       es: "Un shooter espacial jugable hecho con LÖVE2D en Lua, publicado en Itch.io.",
