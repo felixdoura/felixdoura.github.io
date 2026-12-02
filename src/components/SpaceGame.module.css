@@ -14,7 +14,7 @@
   border: 1px solid rgba(0, 255, 180, 0.4);
   box-shadow: 0 0 40px rgba(0, 255, 180, 0.12);
   background: #080b14;
-  width: min(360px, 100%, calc((100vh - 80px) * 360 / 540));
+  width: min(360px, 100%, calc((100vh / var(--zoom, 1) - 80px) * 360 / 540));
 }
 
 .bar {

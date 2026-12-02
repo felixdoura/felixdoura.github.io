@@ -20,6 +20,22 @@ html {
   scroll-behavior: smooth;
 }
 
+/* The layout is sized in px for regular screens; on large monitors the
+   whole page scales up so the text doesn't look tiny. */
+@media (min-width: 1700px) {
+  html {
+    --zoom: 1.2;
+    zoom: 1.2;
+  }
+}
+
+@media (min-width: 2200px) {
+  html {
+    --zoom: 1.4;
+    zoom: 1.4;
+  }
+}
+
 body {
   background: var(--bg);
   color: var(--text-primary);
