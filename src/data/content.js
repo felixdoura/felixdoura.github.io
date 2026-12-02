@@ -6,8 +6,8 @@ export const personal = {
   lastName: "Doura",
   handle: "felixdoura",
   tagline: {
-    en: "Full stack developer and software architect.",
-    es: "Desarrollador full stack y arquitecto de software.",
+    en: "Software Developer | Tech Lead | C.P.O.",
+    es: "Desarrollador de Software | Líder Técnico | C.P.O.",
   },
   taglineSub: {
     en: "Software engineering solutions, from architecture to production.",
