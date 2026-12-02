@@ -6,204 +6,167 @@ export const personal = {
   lastName: "Doura",
   handle: "felixdoura",
   tagline: {
-    en: "I build software people play and use —",
+    en: "I build software people use and play —",
     es: "Construyo software que la gente usa y juega —",
   },
   taglineSub: {
-    en: "from pixel interfaces to game worlds.",
-    es: "desde interfaces pixel a mundos de juego.",
+    en: "from web platforms to game worlds.",
+    es: "desde plataformas web hasta mundos de juego.",
   },
   status: {
-    en: "open to new opportunities",
-    es: "abierto a nuevas oportunidades",
+    en: "open to new projects and opportunities",
+    es: "disponible para nuevos proyectos",
   },
   location: "Buenos Aires, Argentina",
   email: "felixdoura@gmail.com",
   github: "https://github.com/felixdoura",
   linkedin: "https://www.linkedin.com/in/felixdoura/",
+  instagram: "https://www.instagram.com/felixdoura.dev/",
+  x: "https://x.com/felixdouradev",
   portfolio: "https://felixdoura.github.io",
   roles: [
     "Tech Lead",
-    { en: "Software Developer", es: "Desarrollador de Software" },
-    "Chief Product Officer",
+    "Full Stack Developer",
+    "Project Manager · Product Owner",
     { en: "Game Developer", es: "Desarrollador de Videojuegos" },
-  ],
-  about: [
-    {
-      label: { en: "Summary", es: "Resumen" },
-      value: {
-        en: "Technology executive with a proven track record bridging strategic leadership and hands-on technical execution. Full Stack engineer and AI specialist with deep expertise in cloud and on-premise architectures, agile delivery, and cross-functional team operations.",
-        es: "Ejecutivo de tecnología con trayectoria comprobada uniendo liderazgo estratégico y ejecución técnica. Ingeniero Full Stack y especialista en IA, con experiencia en arquitecturas cloud y on-premise, entrega ágil y gestión de equipos multidisciplinarios.",
-      },
-    },
-    {
-      label: { en: "Currently", es: "Actualmente" },
-      value: {
-        en: "Chief of Staff at the Government of the City of Buenos Aires, overseeing strategic coordination across ministerial areas and driving digital transformation initiatives at scale.",
-        es: "Jefe de Gabinete en el Gobierno de la Ciudad de Buenos Aires, a cargo de la coordinación estratégica entre áreas ministeriales e impulsando iniciativas de transformación digital a gran escala.",
-      },
-    },
-    {
-      label: { en: "Education", es: "Formación" },
-      value: {
-        en: "Software Engineering — Universidad de Belgrano (in progress, exp. 2028). CS50 — Harvard University (2023). Videogame Development & Design — Image Campus.",
-        es: "Ingeniería en Software — Universidad de Belgrano (en curso, egreso est. 2028). CS50 — Harvard University (2023). Desarrollo y Diseño de Videojuegos — Image Campus.",
-      },
-    },
-    {
-      label: { en: "Languages", es: "Idiomas" },
-      value: {
-        en: "Spanish — Native · English — Professional",
-        es: "Español — Nativo · Inglés — Profesional",
-      },
-    },
   ],
 };
 
+// "How I work": short principles, each backed by something real.
+export const principles = [
+  {
+    title: { en: "Understand before automating", es: "Entender antes de automatizar" },
+    text: {
+      en: "Before writing code I look at how users solve the problem today. That's how a billing integration ended up importing existing certificates instead of forcing new ones.",
+      es: "Antes de escribir código miro cómo resuelve hoy el problema el usuario. Así una integración de facturación terminó importando certificados existentes en lugar de obligar a generar nuevos.",
+    },
+  },
+  {
+    title: { en: "Fix the cause, not the symptom", es: "La causa, no el síntoma" },
+    text: {
+      en: "A quick patch hides the problem until it comes back. When a bug points to a design issue, I fix the design.",
+      es: "Un parche rápido esconde el problema hasta que vuelve. Si un bug apunta a un problema de diseño, arreglo el diseño.",
+    },
+  },
+  {
+    title: { en: "Tested before production", es: "Probado antes de producción" },
+    text: {
+      en: "Every project gets a separate staging environment with mock data and payments. Clients approve each release there before it goes live.",
+      es: "Cada proyecto tiene un entorno de pruebas con datos y pagos simulados. El cliente aprueba cada versión ahí antes de que salga a producción.",
+    },
+  },
+  {
+    title: { en: "Traceable by design", es: "Trazable desde el diseño" },
+    text: {
+      en: "Data you can audit: state is derived from its history, so when a number doesn't add up you know exactly why.",
+      es: "Datos que se pueden auditar: el estado se calcula a partir de su historial, así cuando un número no cierra se sabe exactamente por qué.",
+    },
+  },
+];
+
 export const skills = [
   {
-    name: { en: "Game dev", es: "Videojuegos" },
-    items: ["Unity", "Unreal Engine", "WebGL", "Itch.io"],
-  },
-  {
-    name: { en: "Languages", es: "Lenguajes" },
-    items: ["JavaScript", "Python", "C", "C++", "C#", "PHP"],
-  },
-  {
-    name: { en: "Frontend Frameworks & Libraries", es: "Frameworks y librerías frontend" },
-    items: ["React", "React-Redux", "Angular", "Next.js", "Vue.js"],
+    name: "Frontend",
+    items: ["JavaScript", "TypeScript", "React", "Vite", "HTML / CSS"],
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express", ".NET", "Flask"],
+    items: ["Node.js", "Express", "Python", "REST APIs", "Serverless"],
   },
   {
-    name: { en: "Databases", es: "Bases de datos" },
-    items: ["MySQL", "MariaDB", "MongoDB"],
+    name: { en: "Data", es: "Datos" },
+    items: ["PostgreSQL", "MySQL", "MongoDB", "Prisma", "Supabase"],
   },
   {
-    name: { en: "Monitoring", es: "Monitoreo" },
-    items: ["Elastic", "Dynatrace", "PRTG"],
+    name: { en: "Integrations & DevOps", es: "Integraciones y DevOps" },
+    items: ["Mercado Pago", "ARCA", "GitHub Actions", "Netlify", "CI/CD"],
   },
   {
-    name: { en: "Tools & design", es: "Herramientas y diseño" },
-    items: ["Git", "GitHub Actions", "Postman", "Figma"],
+    name: { en: "Product & delivery", es: "Producto y gestión" },
+    items: ["Scrum", "Roadmaps", "Backlog", { en: "Estimation", es: "Estimación" }, "QA"],
+  },
+  {
+    name: { en: "Game dev", es: "Videojuegos" },
+    items: ["Unity", "C#", "LÖVE2D", "Lua"],
   },
 ];
 
-export const experience = [
+// Compact career timeline. The full detail lives on the CV page.
+export const timeline = [
   {
-    role: { en: "Chief of Staff", es: "Jefe de Gabinete" },
-    company: { en: "Government of the City of Buenos Aires", es: "Gobierno de la Ciudad de Buenos Aires" },
-    org: { en: "Public Sector", es: "Sector Público" },
-    period: { en: "Current", es: "Actual" },
-    bullets: [
-      {
-        en: "Lead strategic coordination across ministerial areas, aligning projects and programs with government-wide KPIs.",
-        es: "Lidero la coordinación estratégica entre áreas ministeriales, alineando proyectos y programas con los KPIs de gobierno.",
-      },
-      {
-        en: "Drive inter-ministerial technology and policy initiatives, supervising technical and budgetary reports.",
-        es: "Impulso iniciativas interministeriales de tecnología y políticas públicas, supervisando informes técnicos y presupuestarios.",
-      },
-      {
-        en: "Act as executive advisor to senior leadership, providing data-driven recommendations and process improvements.",
-        es: "Asesoro a la alta dirección con recomendaciones basadas en datos y mejoras de procesos.",
-      },
-      {
-        en: "Oversee compliance and monitoring of digital transformation roadmaps, ensuring on-time delivery of high-impact programs.",
-        es: "Superviso el cumplimiento y seguimiento de las hojas de ruta de transformación digital, asegurando la entrega en tiempo de programas de alto impacto.",
-      },
-    ],
+    period: { en: "2022 — now", es: "2022 — hoy" },
+    role: { en: "Full Stack Developer & Tech Lead", es: "Desarrollador Full Stack y Líder Técnico" },
+    org: "Freelance / Dynova",
   },
   {
-    role: { en: "Freelance Full Stack Web Developer", es: "Desarrollador Web Full Stack Freelance" },
-    company: { en: "Multiple Clients", es: "Múltiples clientes" },
-    org: { en: "Remote", es: "Remoto" },
-    period: { en: "Previous", es: "Anterior" },
-    bullets: [
-      {
-        en: "Designed, developed, and deployed end-to-end web applications managing full front-end and back-end architecture.",
-        es: "Diseñé, desarrollé y desplegué aplicaciones web de punta a punta, gestionando toda la arquitectura front-end y back-end.",
-      },
-      {
-        en: "Integrated RESTful APIs, implemented authentication and security best practices, and optimized for high-availability.",
-        es: "Integré APIs RESTful, implementé autenticación y buenas prácticas de seguridad, y optimicé para alta disponibilidad.",
-      },
-      {
-        en: "Managed hosting, CI/CD pipelines, version control, and ongoing maintenance for reliable digital solutions.",
-        es: "Gestioné hosting, pipelines de CI/CD, control de versiones y mantenimiento continuo de soluciones digitales confiables.",
-      },
-      {
-        en: "Delivered responsive UIs alongside scalable server-side systems, consistently meeting client timelines.",
-        es: "Entregué interfaces responsive junto a sistemas server-side escalables, cumpliendo consistentemente los plazos de los clientes.",
-      },
-    ],
+    period: "2024 — 2026",
+    role: { en: "Chief of Staff → Deputy Operations Manager", es: "Jefe de Gabinete → Subgerente Operativo" },
+    org: { en: "Government of the City of Buenos Aires", es: "Gobierno de la Ciudad de Buenos Aires" },
   },
   {
+    period: "2023",
+    role: "Frontend Developer",
+    org: "GAOTek · Alarmas & Seguridad",
+  },
+  {
+    period: "2020 — 2023",
+    role: { en: "Founder", es: "Fundador" },
+    org: { en: "Own food & beverage business", es: "Emprendimiento gastronómico propio" },
+  },
+  {
+    period: "2017 — 2020",
     role: { en: "Sales Supervisor", es: "Supervisor de Ventas" },
-    company: "Work & Fun Ltd.",
-    org: "Buenos Aires",
-    period: { en: "Previous", es: "Anterior" },
-    bullets: [
-      {
-        en: "Oversaw daily sales operations and led a team toward performance targets.",
-        es: "Supervisé las operaciones diarias de ventas y lideré un equipo hacia sus objetivos de desempeño.",
-      },
-      {
-        en: "Optimized workflows to improve operational efficiency and contributed to forecasting activities.",
-        es: "Optimicé flujos de trabajo para mejorar la eficiencia operativa y participé en la proyección de ventas.",
-      },
-      {
-        en: "Coordinated with senior management to implement promotional and commercial initiatives.",
-        es: "Coordiné con la gerencia la implementación de iniciativas comerciales y promocionales.",
-      },
-    ],
+    org: "Work & Fun Ltd.",
   },
 ];
 
-export const certifications = [
-  { name: "CS50 — Computer Science", issuer: "Harvard University", year: "2023" },
-  { name: "Full Stack Web Developer", issuer: "Digital House", year: "" },
-  { name: { en: "Videogame Development & Design", es: "Desarrollo y Diseño de Videojuegos" }, issuer: "Image Campus", year: "" },
-  { name: { en: "Public Policy & Project Management", es: "Políticas Públicas y Gestión de Proyectos" }, issuer: "Universidad Siglo 21", year: "" },
-  { name: { en: "AI Productivity", es: "Productividad con IA" }, issuer: "EducaciónIT", year: "" },
-];
-
-// Featured projects. `type` must be one of the keys in ui.projectTypes
-// ("gamedev", "webdev", ...). To add a project, copy one of these objects.
+// Featured projects. `type` must be one of the keys in ui.projectTypes.
+// `decision` is the one interesting call behind the project.
 export const projects = [
   {
     type: "webdev",
-    name: "Innova Desarrollo Social",
+    name: "Innova Trabajo Social",
     description: {
-      en: "Education platform with student accounts, course catalog, multiple payment methods and a custom admin panel. Students see all their courses in one place and download receipts and certificates; the team manages courses, pricing, payments, enrollments, coupons and certificates from the web.",
-      es: "Plataforma educativa con cuentas de usuario, catálogo de cursos, varios medios de pago y un panel de administración propio. Cada alumna o alumno ve todos sus cursos en un solo lugar y descarga sus comprobantes y certificados; el equipo gestiona cursos, precios, pagos, inscriptos, cupones y certificados desde la web.",
+      en: "E-learning platform built from scratch: course catalog, student accounts, online payments, coupons, certificates, electronic invoicing and a custom admin panel.",
+      es: "Plataforma educativa hecha desde cero: catálogo de cursos, cuentas de alumnos, pagos online, cupones, certificados, facturación electrónica y un panel de administración propio.",
     },
-    tags: ["React", "Vite", "Netlify Functions", "Supabase", "Mercado Pago", "Resend"],
+    decision: {
+      en: "Invoice issuers already had their tax certificates, so instead of generating new ones the platform imports them.",
+      es: "Los emisores ya tenían sus certificados fiscales, así que en lugar de generar nuevos la plataforma los importa.",
+    },
+    tags: ["React", "Vite", "Netlify Functions", "Supabase", "Mercado Pago", "ARCA"],
     url: "https://innovatrabajosocial.com.ar/",
+    repo: null,
+  },
+  {
+    type: "saas",
+    name: "Cat Warehouse Manager",
+    description: {
+      en: "Multi-tenant inventory SaaS for retail businesses. Each business gets an isolated account with products, warehouses and stock movements.",
+      es: "SaaS de gestión de stock multi-tenant para comercios. Cada negocio tiene su cuenta aislada con productos, depósitos y movimientos.",
+    },
+    decision: {
+      en: "Stock is never stored as a number: it's calculated from an append-only movement history, so it can always be audited.",
+      es: "El stock nunca se guarda como un número: se calcula a partir de un historial de movimientos que no se modifica, así siempre se puede auditar.",
+    },
+    tags: ["React", "TypeScript", "Express", "Prisma", "PostgreSQL"],
+    status: { en: "in development", es: "en desarrollo" },
+    url: null,
     repo: null,
   },
   {
     type: "gamedev",
     name: "Felix Starship",
     description: {
-      en: "Portfolio game built with LÖVE2D in Lua. A playable space shooter available on Itch.io.",
-      es: "Juego portfolio hecho con LÖVE2D en Lua. Un shooter espacial jugable disponible en Itch.io.",
+      en: "A playable space shooter made with LÖVE2D in Lua, published on Itch.io.",
+      es: "Un shooter espacial jugable hecho con LÖVE2D en Lua, publicado en Itch.io.",
+    },
+    decision: {
+      en: "Want a quick taste? There's a mini version hidden in this site.",
+      es: "¿Querés probarlo rápido? Hay una versión mini escondida en este sitio.",
     },
     tags: ["LÖVE2D", "Lua", "Itch.io"],
     url: "https://felixdoura.itch.io/felix-starship-portfolio-game",
     repo: null,
-  },
-  {
-    type: "webdev",
-    name: "Portfolio site",
-    description: {
-      en: "Personal portfolio and project hub. Bilingual React app hosted on GitHub Pages.",
-      es: "Portfolio personal y hub de proyectos. App React bilingüe alojada en GitHub Pages.",
-    },
-    tags: ["React", "JavaScript", "GitHub Pages"],
-    url: "https://felixdoura.github.io",
-    repo: "https://github.com/felixdoura/felixdoura.github.io",
   },
 ];

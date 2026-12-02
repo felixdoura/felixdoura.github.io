@@ -143,6 +143,28 @@
   border-color: rgba(0, 255, 180, 0.6);
 }
 
+.playHint {
+  margin-top: 22px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(226, 232, 240, 0.35);
+  letter-spacing: 0.06em;
+}
+
+.playLink {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--neon);
+  border-bottom: 1px dashed rgba(0, 255, 180, 0.45);
+  cursor: pointer;
+}
+
+.playLink:hover {
+  border-bottom-style: solid;
+}
+
 .scanLine {
   position: absolute;
   bottom: 0;

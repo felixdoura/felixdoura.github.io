@@ -6,8 +6,10 @@ import s from "./Contact.module.css";
 
 const links = [
   { label: "email", href: `mailto:${personal.email}`, text: personal.email },
-  { label: "linkedin", href: personal.linkedin, text: "felixdoura" },
+  { label: "linkedin", href: personal.linkedin, text: "in/felixdoura" },
   { label: "github", href: personal.github, text: "github.com/felixdoura" },
+  { label: "instagram", href: personal.instagram, text: "@felixdoura.dev" },
+  { label: "x", href: personal.x, text: "@felixdouradev" },
 ];
 
 export default function Contact() {
@@ -35,6 +37,7 @@ export default function Contact() {
       </section>
       <footer className={s.footer}>
         <span className={s.footerText}>felix doura © {new Date().getFullYear()}</span>
+        <span className={s.footerText}>↑↑↓↓←→←→ B A</span>
         <span className={s.footerText}>{t.contact.builtWith}</span>
       </footer>
     </>

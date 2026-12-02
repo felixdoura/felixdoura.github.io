@@ -72,6 +72,26 @@
   color: var(--neon);
 }
 
+a.link {
+  text-decoration: none;
+}
+
+.play {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  padding: 5px 10px;
+  background: rgba(0, 255, 180, 0.06);
+  border: 1px solid rgba(0, 255, 180, 0.35);
+  color: var(--neon);
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.play:hover {
+  background: rgba(0, 255, 180, 0.14);
+}
+
 
 .right {
   display: flex;
@@ -117,9 +137,21 @@
   outline-offset: 2px;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 960px) {
+  .links {
+    gap: 18px;
+  }
+  .right {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 860px) {
   .links {
     display: none;
+  }
+  .right {
+    gap: 12px;
   }
 }
 

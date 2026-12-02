@@ -3,9 +3,9 @@ import { personal } from "../data/content";
 import { useLang, LANGS } from "../i18n";
 import styles from "./Nav.module.css";
 
-const links = ["about", "skills", "projects", "experience", "contact"];
+const links = ["projects", "howIWork", "stack", "timeline", "contact"];
 
-export default function Nav() {
+export default function Nav({ onPlay }) {
   const [scrolled, setScrolled] = useState(false);
   const { lang, setLang, t } = useLang();
 
@@ -34,7 +34,15 @@ export default function Nav() {
               </button>
             </li>
           ))}
+          <li>
+            <a href="#cv" className={styles.link}>
+              {t.nav.cv}
+            </a>
+          </li>
         </ul>
+        <button className={styles.play} onClick={onPlay}>
+          {t.nav.play}
+        </button>
         <button
           className={styles.langSwitch}
           onClick={() => setLang(lang === "en" ? "es" : "en")}

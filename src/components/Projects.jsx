@@ -30,12 +30,15 @@ function langToCategory(lang) {
   return "other";
 }
 
-function FeaturedCard({ project }) {
+function FeaturedCard({ project, onPlay }) {
   const { t, tr } = useLang();
   return (
-    <div className={s.card}>
+    <div className={`${s.card} ${s.featured}`}>
       <div className={s.cardHeader}>
-        <span className={s.cardType}>{t.projectTypes[project.type] ?? project.type}</span>
+        <span className={s.cardType}>
+          {t.projectTypes[project.type] ?? project.type}
+          {project.status && <span className={s.cardStatus}> · {tr(project.status)}</span>}
+        </span>
         <div className={s.cardLinks}>
           {project.url && (
             <a href={project.url} target="_blank" rel="noreferrer" className={s.cardLink} title={t.projects.live}>
@@ -51,8 +54,22 @@ function FeaturedCard({ project }) {
       </div>
       <h3 className={s.cardName}>{project.name}</h3>
       <p className={s.cardDesc}>{tr(project.description)}</p>
+      {project.decision && (
+        <div className={s.decision}>
+          <span className={s.decisionLabel}>{t.projects.decision}</span>
+          <p className={s.decisionText}>
+            {tr(project.decision)}
+            {project.type === "gamedev" && onPlay && (
+              <>
+                {" "}
+                <button className={s.inlinePlay} onClick={onPlay}>{t.nav.play}</button>
+              </>
+            )}
+          </p>
+        </div>
+      )}
       <div className={s.cardTags}>
-        {project.tags.map((t) => <span key={t} className={s.tag}>{t}</span>)}
+        {project.tags.map((tag) => <span key={tag} className={s.tag}>{tag}</span>)}
       </div>
     </div>
   );
@@ -88,7 +105,7 @@ function RepoCard({ repo }) {
   );
 }
 
-export default function Projects() {
+export default function Projects({ onPlay }) {
   const [filter, setFilter] = useState("all");
   const [showAll, setShowAll] = useState(false);
   const { repos, loading, error } = useGithubRepos(personal.handle);
@@ -104,11 +121,11 @@ export default function Projects() {
   return (
     <section id="projects" className={styles.section}>
       <div className={styles.inner}>
-        <p className={styles.sectionLabel}>// 03</p>
+        <p className={styles.sectionLabel}>// 01</p>
         <h2 className={styles.sectionTitle}>{t.sections.projects}</h2>
 
         <div className={s.featuredGrid}>
-          {featured.map((p) => <FeaturedCard key={p.name} project={p} />)}
+          {featured.map((p) => <FeaturedCard key={p.name} project={p} onPlay={onPlay} />)}
         </div>
 
         <div className={s.filterRow}>

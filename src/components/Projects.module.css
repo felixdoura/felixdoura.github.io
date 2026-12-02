@@ -170,3 +170,62 @@
   color: var(--neon);
   background: rgba(0, 255, 180, 0.03);
 }
+
+.featured {
+  padding: 20px 22px;
+  gap: 10px;
+}
+
+.featured .cardName {
+  font-size: 17px;
+  text-transform: none;
+}
+
+.featured .cardDesc {
+  font-size: 13px;
+  flex: 0;
+}
+
+.cardStatus {
+  color: rgba(226, 232, 240, 0.4);
+}
+
+.decision {
+  border-left: 2px solid rgba(0, 255, 180, 0.45);
+  padding: 6px 0 6px 12px;
+  margin: 4px 0;
+  flex: 1;
+}
+
+.decisionLabel {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--neon);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  opacity: 0.8;
+}
+
+.decisionText {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(226, 232, 240, 0.75);
+}
+
+.inlinePlay {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  padding: 2px 8px;
+  margin-left: 2px;
+  background: rgba(0, 255, 180, 0.08);
+  border: 1px solid rgba(0, 255, 180, 0.4);
+  color: var(--neon);
+}
+
+.inlinePlay:hover {
+  background: rgba(0, 255, 180, 0.16);
+}

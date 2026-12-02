@@ -1,0 +1,195 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 24px 20px 60px;
+}
+
+.toolbar {
+  max-width: 840px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.back {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--neon);
+  text-decoration: none;
+  letter-spacing: 0.06em;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  padding: 9px 18px;
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--neon);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.secondary {
+  color: var(--neon);
+  border: 1px solid rgba(0, 255, 180, 0.35);
+}
+
+/* The sheet looks like a printed page on screen and prints as one. */
+.sheet {
+  max-width: 840px;
+  margin: 0 auto;
+  background: #ffffff;
+  color: #1c2230;
+  padding: 48px 56px;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  border-top: 4px solid var(--neon);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 24pt;
+  font-weight: 700;
+  color: #0b5f4c;
+  letter-spacing: -0.01em;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 11pt;
+  margin-top: 2px;
+}
+
+.contact {
+  font-size: 9.5pt;
+  color: #4a5568;
+  margin-top: 4px;
+}
+
+.h2 {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #0b5f4c;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #0b5f4c;
+  padding-bottom: 2px;
+  margin: 14px 0 6px;
+  break-after: avoid;
+}
+
+.p {
+  margin: 0;
+}
+
+.skills {
+  margin: 0;
+}
+
+.skillRow {
+  margin-bottom: 2px;
+}
+
+.skillRow dt {
+  display: inline;
+  font-weight: 700;
+}
+
+.skillRow dd {
+  display: inline;
+  margin: 0;
+}
+
+.job {
+  margin-bottom: 8px;
+}
+
+.jobHead,
+.jobOrg {
+  break-after: avoid;
+}
+
+.jobHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.jobRole {
+  font-size: 10.5pt;
+}
+
+.jobDates {
+  font-weight: 600;
+  white-space: nowrap;
+  font-size: 10pt;
+}
+
+.jobOrg {
+  font-style: italic;
+  color: #4a5568;
+  margin-bottom: 2px;
+}
+
+.ul {
+  margin: 2px 0 0 18px;
+  padding: 0;
+}
+
+.ul li {
+  margin-bottom: 1px;
+  orphans: 2;
+  widows: 2;
+}
+
+@media (max-width: 640px) {
+  .sheet {
+    padding: 28px 20px;
+  }
+  .jobHead {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+  :global(body) {
+    background: #ffffff !important;
+  }
+  .page {
+    background: #ffffff;
+    padding: 0;
+  }
+  .toolbar {
+    display: none;
+  }
+  .sheet {
+    max-width: none;
+    padding: 0;
+    border-top: none;
+  }
+}

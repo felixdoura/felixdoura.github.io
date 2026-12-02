@@ -3,7 +3,7 @@ import { personal } from "../data/content";
 import { useLang } from "../i18n";
 import styles from "./Hero.module.css";
 
-export default function Hero() {
+export default function Hero({ onPlay }) {
   const { t, tr } = useLang();
   return (
     <section className={styles.hero} id="hero">
@@ -35,13 +35,19 @@ export default function Hero() {
           >
             {t.hero.viewProjects}
           </button>
-          <a
-            href={`mailto:${personal.email}`}
-            className={styles.btnGhost}
-          >
+          <a href="#cv" className={styles.btnGhost}>
+            {t.hero.cv}
+          </a>
+          <a href={`mailto:${personal.email}`} className={styles.btnGhost}>
             {t.hero.getInTouch}
           </a>
         </div>
+        <p className={styles.playHint}>
+          {t.hero.playHint}{" "}
+          <button className={styles.playLink} onClick={onPlay}>
+            {t.hero.playLink} ▶
+          </button>
+        </p>
       </div>
       <div className={styles.scanLine} aria-hidden="true" />
     </section>
