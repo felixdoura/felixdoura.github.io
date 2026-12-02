@@ -70,7 +70,7 @@ export default function App() {
       <Nav onPlay={openGame} />
       <main>
         <Hero onPlay={openGame} />
-        <Projects onPlay={openGame} />
+        <Projects />
         <Principles />
         <Skills />
         <Timeline />

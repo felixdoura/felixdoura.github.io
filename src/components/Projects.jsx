@@ -30,7 +30,7 @@ function langToCategory(lang) {
   return "other";
 }
 
-function FeaturedCard({ project, onPlay }) {
+function FeaturedCard({ project }) {
   const { t, tr } = useLang();
   return (
     <div className={`${s.card} ${s.featured}`}>
@@ -56,13 +56,15 @@ function FeaturedCard({ project, onPlay }) {
       <p className={s.cardDesc}>{tr(project.description)}</p>
       {project.decision && (
         <div className={s.decision}>
-          <span className={s.decisionLabel}>{t.projects.decision}</span>
+          <span className={s.decisionLabel}>{project.decisionLabel ? tr(project.decisionLabel) : t.projects.decision}</span>
           <p className={s.decisionText}>
             {tr(project.decision)}
-            {project.type === "gamedev" && onPlay && (
+            {project.cta && project.url && (
               <>
                 {" "}
-                <button className={s.inlinePlay} onClick={onPlay}>{t.nav.play}</button>
+                <a href={project.url} target="_blank" rel="noreferrer" className={s.inlinePlay}>
+                  {tr(project.cta)} ↗
+                </a>
               </>
             )}
           </p>
@@ -105,7 +107,7 @@ function RepoCard({ repo }) {
   );
 }
 
-export default function Projects({ onPlay }) {
+export default function Projects() {
   const [filter, setFilter] = useState("all");
   const [showAll, setShowAll] = useState(false);
   const { repos, loading, error } = useGithubRepos(personal.handle, repoAllowlist);
@@ -125,7 +127,7 @@ export default function Projects({ onPlay }) {
         <h2 className={styles.sectionTitle}>{t.sections.projects}</h2>
 
         <div className={s.featuredGrid}>
-          {featured.map((p) => <FeaturedCard key={p.name} project={p} onPlay={onPlay} />)}
+          {featured.map((p) => <FeaturedCard key={p.name} project={p} />)}
         </div>
 
         <div className={s.filterRow}>
