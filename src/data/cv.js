@@ -27,10 +27,10 @@ export const cv = {
       languages: "Idiomas",
     },
     summary:
-      "Líder de proyectos digitales con perfil técnico. Durante más de dos años dirigí la gestión de las plataformas de atención ciudadana del Gobierno de la Ciudad de Buenos Aires (BA Colaborativa, filas virtuales y turnos, inscripciones), con más de 6.500.000 solicitudes, 950.000 usuarios y 4.850.000 personas atendidas en 90 sedes. Coordiné equipos técnicos, proveedores de desarrollo y áreas de gobierno, definí prioridades y hojas de ruta, y controlé horas, plazos y calidad de cada entrega. Además desarrollo productos web de punta a punta, lo que me permite hablar el idioma de los equipos de ingeniería.",
+      "Líder de proyectos digitales con perfil técnico. Durante más de dos años dirigí la gestión de las plataformas de atención ciudadana del Gobierno de la Ciudad de Buenos Aires (BA Colaborativa, Filas BA, inscripciones), con más de 6.500.000 solicitudes, 950.000 usuarios y 4.850.000 personas atendidas en más de 90 sedes. Coordiné equipos técnicos, proveedores de desarrollo y áreas de gobierno, definí prioridades y hojas de ruta, y controlé horas, plazos y calidad de cada entrega. Además desarrollo productos web de punta a punta, lo que me permite hablar el idioma de los equipos de ingeniería.",
     projects: [
       ["BA Colaborativa", "+6.500.000 solicitudes | +600 prestaciones activas", "Solicitudes, reclamos y mesas de ayuda de la Ciudad. Gestión de la hoja de ruta, versiones y demanda de las áreas."],
-      ["Fila Cero y sistemas de turnos", "+4.850.000 personas atendidas | 90 sedes", "Filas virtuales y turnos en hospitales, centros de salud y sedes comunales."],
+      ["Filas BA", "+4.850.000 personas atendidas | +90 sedes", "Sistema de filas virtuales y turnos en sedes comunales, hospitales y otros espacios de la Ciudad."],
       ["Plataforma de inscripciones", "70.000 programas de inscripción", "Inscripción online a colonias, escuelas deportivas y espacios de la Ciudad."],
       ["Ventanilla Única de Educación", "Soporte de conectividad para unas 850 escuelas", "Mesas de ayuda del Ministerio de Educación integradas en BA Colaborativa."],
       ["Visión BA", "Integración de canales de atención", "Orquestador de APIs que alimenta canales conversacionales como BOTI y BAX."],
@@ -142,10 +142,10 @@ export const cv = {
       languages: "Languages",
     },
     summary:
-      "Digital project leader with a technical background. For over two years I led the management of the citizen service platforms of the Government of the City of Buenos Aires (BA Colaborativa, virtual queues and appointments, enrollments), handling 6,500,000+ requests, 950,000 users and 4,850,000 people served across 90 sites. I coordinated technical teams, development vendors and government areas, set priorities and roadmaps, and controlled hours, deadlines and quality on every release. I also build end-to-end web products, so I speak the language of engineering teams.",
+      "Digital project leader with a technical background. For over two years I led the management of the citizen service platforms of the Government of the City of Buenos Aires (BA Colaborativa, Filas BA, enrollments), handling 6,500,000+ requests, 950,000 users and 4,850,000 people served across 90+ sites. I coordinated technical teams, development vendors and government areas, set priorities and roadmaps, and controlled hours, deadlines and quality on every release. I also build end-to-end web products, so I speak the language of engineering teams.",
     projects: [
       ["BA Colaborativa", "6,500,000+ requests | 600+ active services", "The City's requests, complaints and help desks platform. Managed roadmap, releases and demand from government areas."],
-      ["Fila Cero & appointment systems", "4,850,000+ people served | 90 sites", "Virtual queues and appointments across hospitals, health centers and district offices."],
+      ["Filas BA", "4,850,000+ people served | 90+ sites", "Virtual queue and appointment system across district offices, hospitals and other City sites."],
       ["Enrollment platform", "70,000 enrollment programs", "Online enrollment for City summer camps, sports schools and venues."],
       ["Education Single Help Desk", "Connectivity support for about 850 schools", "Ministry of Education help desks integrated into BA Colaborativa."],
       ["Visión BA", "Service channel integration", "API orchestrator that powers conversational channels such as BOTI and BAX."],

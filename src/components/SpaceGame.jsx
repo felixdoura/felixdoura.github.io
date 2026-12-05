@@ -231,7 +231,7 @@ export default function SpaceGame({ onClose }) {
       }
     };
 
-    const centerText = (str, y, size, color, font = "JetBrains Mono, monospace") => {
+    const centerText = (str, y, size, color, font = "Martian Mono, monospace") => {
       ctx.font = `${size}px ${font}`;
       ctx.fillStyle = color;
       ctx.textAlign = "center";
@@ -239,7 +239,7 @@ export default function SpaceGame({ onClose }) {
     };
 
     const wrap = (str, y, size, color) => {
-      ctx.font = `${size}px JetBrains Mono, monospace`;
+      ctx.font = `${size}px Martian Mono, monospace`;
       const words = str.split(" ");
       let line = "";
       const lines = [];
@@ -276,7 +276,7 @@ export default function SpaceGame({ onClose }) {
       if (g.mode !== "over") drawShip(ctx, g.x, H - 50, g.hurtT > 0 && Math.floor(g.hurtT * 10) % 2 === 0);
 
       // HUD
-      ctx.font = "11px JetBrains Mono, monospace";
+      ctx.font = "11px Martian Mono, monospace";
       ctx.textAlign = "left";
       ctx.fillStyle = NEON;
       ctx.fillText(`${tx.score}: ${g.score}`, 12, 22);
@@ -288,7 +288,7 @@ export default function SpaceGame({ onClose }) {
       if (g.mode === "ready") {
         ctx.fillStyle = "rgba(8,11,20,0.7)";
         ctx.fillRect(0, 0, W, H);
-        centerText(tx.title, 190, 30, NEON, "Space Grotesk, sans-serif");
+        centerText(tx.title, 190, 30, NEON, "Oxanium, sans-serif");
         let y = wrap(tx.intro, 232, 12, "rgba(226,232,240,0.8)");
         y = wrap(tx.controls, y + 14, 10, "rgba(226,232,240,0.45)");
         centerText(tx.start, y + 34, 12, Math.floor(g.time * 2) % 2 === 0 ? NEON : "rgba(0,255,180,0.45)");
@@ -296,7 +296,7 @@ export default function SpaceGame({ onClose }) {
       if (g.mode === "over") {
         ctx.fillStyle = "rgba(8,11,20,0.75)";
         ctx.fillRect(0, 0, W, H);
-        centerText("GAME OVER", 200, 30, BUG, "Space Grotesk, sans-serif");
+        centerText("GAME OVER", 200, 30, BUG, "Oxanium, sans-serif");
         let y = wrap(tx.over, 240, 12, "rgba(226,232,240,0.8)");
         centerText(`${tx.score}: ${g.score}  |  ${tx.best}: ${g.best}`, y + 20, 13, NEON);
         centerText(tx.restart, y + 56, 11, "rgba(226,232,240,0.6)");

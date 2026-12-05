@@ -3,9 +3,9 @@
   --neon: #00ffb4;
   --text-primary: #f0f6ff;
   --text-muted: rgba(226, 232, 240, 0.55);
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-sans: 'Space Grotesk', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Oxanium', 'Bai Jamjuree', sans-serif;
+  --font-sans: 'Bai Jamjuree', sans-serif;
+  --font-mono: 'Martian Mono', monospace;
   --border-neon: rgba(0, 255, 180, 0.1);
   --border-neon-hover: rgba(0, 255, 180, 0.3);
 }
