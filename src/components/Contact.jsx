@@ -96,7 +96,7 @@ export default function Contact() {
     <>
       <section id="contact" className={styles.section}>
         <div className={styles.inner}>
-          <p className={styles.sectionLabel}>// 05</p>
+          <p className={styles.sectionLabel}>// 06</p>
           <h2 className={styles.sectionTitle}>{t.sections.contact}</h2>
           <div className={s.grid}>
             <div>

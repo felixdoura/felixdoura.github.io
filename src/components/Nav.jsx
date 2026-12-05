@@ -3,7 +3,7 @@ import { personal } from "../data/content";
 import { useLang, LANGS } from "../i18n";
 import styles from "./Nav.module.css";
 
-const links = ["projects", "howIWork", "stack", "timeline", "contact"];
+const links = ["impact", "projects", "howIWork", "timeline", "contact"];
 
 export default function Nav({ onPlay }) {
   const [scrolled, setScrolled] = useState(false);

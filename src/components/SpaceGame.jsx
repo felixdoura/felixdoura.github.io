@@ -298,7 +298,7 @@ export default function SpaceGame({ onClose }) {
         ctx.fillRect(0, 0, W, H);
         centerText("GAME OVER", 200, 30, BUG, "Space Grotesk, sans-serif");
         let y = wrap(tx.over, 240, 12, "rgba(226,232,240,0.8)");
-        centerText(`${tx.score}: ${g.score}  ·  ${tx.best}: ${g.best}`, y + 20, 13, NEON);
+        centerText(`${tx.score}: ${g.score}  |  ${tx.best}: ${g.best}`, y + 20, 13, NEON);
         centerText(tx.restart, y + 56, 11, "rgba(226,232,240,0.6)");
       }
     };

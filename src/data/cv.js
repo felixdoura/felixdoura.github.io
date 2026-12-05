@@ -1,6 +1,8 @@
 // Full CV, one object per language. The /#cv page renders this, and the
 // downloadable PDFs in public/cv/ are printed from that page, so this file
 // is the single source for the CV.
+//
+// projects: [name, headline metric, one-line description]
 
 const contact = [
   "Buenos Aires, Argentina",
@@ -12,11 +14,12 @@ const contact = [
 
 export const cv = {
   es: {
-    title: "Líder Técnico | Desarrollador Full Stack | Project Manager | Product Owner",
+    title: "Gestión de Proyectos Digitales | Líder Técnico | Desarrollador de Software",
     contact,
     headings: {
       summary: "Perfil profesional",
-      skills: "Habilidades técnicas",
+      projects: "Proyectos de gran escala",
+      skills: "Habilidades",
       experience: "Experiencia profesional",
       other: "Otras experiencias",
       education: "Educación",
@@ -24,43 +27,51 @@ export const cv = {
       languages: "Idiomas",
     },
     summary:
-      "Líder técnico y desarrollador full stack. En el Gobierno de la Ciudad de Buenos Aires planifiqué y monitoreé proyectos de desarrollo, coordiné equipos técnicos y stakeholders e impulsé la transformación digital de plataformas con millones de solicitudes. Como freelance diseño y entrego productos web de punta a punta: arquitectura, pagos, autenticación, facturación electrónica y puesta en producción. Experiencia en JavaScript, TypeScript, React, Node.js, Python y SQL, Scrum, integración de IA y automatización de procesos.",
+      "Líder de proyectos digitales con perfil técnico. Durante más de dos años dirigí la gestión de las plataformas de atención ciudadana del Gobierno de la Ciudad de Buenos Aires (BA Colaborativa, filas virtuales y turnos, inscripciones), con más de 6.500.000 solicitudes, 950.000 usuarios y 4.850.000 personas atendidas en 90 sedes. Coordiné equipos técnicos, proveedores de desarrollo y áreas de gobierno, definí prioridades y hojas de ruta, y controlé horas, plazos y calidad de cada entrega. Además desarrollo productos web de punta a punta, lo que me permite hablar el idioma de los equipos de ingeniería.",
+    projects: [
+      ["BA Colaborativa", "+6.500.000 solicitudes | +600 prestaciones activas", "Solicitudes, reclamos y mesas de ayuda de la Ciudad. Gestión de la hoja de ruta, versiones y demanda de las áreas."],
+      ["Fila Cero y sistemas de turnos", "+4.850.000 personas atendidas | 90 sedes", "Filas virtuales y turnos en hospitales, centros de salud y sedes comunales."],
+      ["Plataforma de inscripciones", "70.000 programas de inscripción", "Inscripción online a colonias, escuelas deportivas y espacios de la Ciudad."],
+      ["Ventanilla Única de Educación", "Soporte de conectividad para unas 850 escuelas", "Mesas de ayuda del Ministerio de Educación integradas en BA Colaborativa."],
+      ["Visión BA", "Integración de canales de atención", "Orquestador de APIs que alimenta canales conversacionales como BOTI y BAX."],
+      ["Control de proveedores con IA", "+15.000 horas de desarrollo clasificadas", "Pipeline en Python que clasifica las horas de los proveedores por proyecto."],
+    ],
     skills: [
+      ["Gestión de proyectos y producto", "Roadmaps, priorización de backlog, Scrum, Jira, proveedores y stakeholders, control de horas y presupuesto, estimación, riesgos"],
       ["Frontend", "HTML5, CSS3, JavaScript, TypeScript, React, Vite, diseño responsive"],
       ["Backend", "Node.js, Express, Python, APIs REST, serverless, autenticación, Mercado Pago, facturación electrónica ARCA"],
       ["Bases de datos", "SQL, PostgreSQL, MySQL, MongoDB, Prisma, Supabase, modelado de datos"],
-      ["DevOps y herramientas", "Git, GitHub Actions, CI/CD, Netlify, hosting y despliegue, arquitectura cloud y on-premise, QA"],
-      ["Gestión de proyectos y producto", "Agile, Scrum, roadmaps, priorización de backlog, relevamiento de requerimientos, gestión de riesgos y stakeholders, control presupuestario, estimación de esfuerzo"],
+      ["DevOps y calidad", "Git, GitHub Actions, CI/CD, Netlify, entornos de desarrollo, QA, homologación y producción"],
       ["IA y automatización", "Integración de IA, productividad con IA, automatización de procesos"],
       ["Otros", "Unity, C#, WordPress, Elementor"],
     ],
     experience: [
       {
-        role: "Desarrollador Full Stack y Líder Técnico",
-        org: "Freelance / Dynova – Remoto",
-        dates: "Nov 2022 – Presente",
-        bullets: [
-          "Diseño y entrego productos web de punta a punta: relevamiento, presupuesto, arquitectura, desarrollo, despliegue y soporte.",
-          "Lideré la versión 2.0 de una plataforma educativa con pagos (Mercado Pago), autenticación con Supabase, cupones y facturación electrónica ARCA con múltiples emisores, validando cada versión en un entorno de pruebas separado.",
-          "Diseñé un SaaS multi-tenant de gestión de stock (React, TypeScript, Express, Prisma, PostgreSQL) con aislamiento de datos por organización y movimientos inmutables para garantizar la trazabilidad.",
-        ],
-      },
-      {
-        role: "Subgerente Operativo",
-        org: "Gobierno de la Ciudad de Buenos Aires – Buenos Aires",
+        role: "Subgerente Operativo de Gestión y Soporte de Proyectos Digitales",
+        org: "Secretaría de Innovación y Transformación Digital, Gobierno de la Ciudad de Buenos Aires",
         dates: "May 2026 – Dic 2026",
         bullets: [
-          "Planifiqué, ejecuté y monitoreé proyectos tecnológicos, articulando equipos técnicos, áreas funcionales y stakeholders.",
-          "Realicé el seguimiento técnico de proyectos de impacto directo en el plan de gobierno: consumo de horas de desarrollo, plazos de entrega y requerimientos técnicos.",
+          "Gestioné el portafolio de proyectos digitales de la Secretaría: planificación, seguimiento de entregas y soporte a equipos de desarrollo y proveedores.",
+          "Controlé el consumo de horas, los plazos y los requerimientos técnicos de proyectos con impacto directo en el plan de gobierno.",
         ],
       },
       {
         role: "Jefe de Gabinete",
-        org: "Gobierno de la Ciudad de Buenos Aires – Buenos Aires",
+        org: "Secretaría de Innovación y Transformación Digital, Gobierno de la Ciudad de Buenos Aires",
         dates: "Ago 2024 – May 2026",
         bullets: [
-          "Lideré hojas de ruta de transformación digital y aseguré la entrega en tiempo y forma de programas de alto impacto: más de 6.500.000 solicitudes, 950.000 usuarios, más de 600 prestaciones activas, 70.000 programas de inscripción y más de 4.850.000 usuarios encolados en 90 sedes.",
-          "Asesoré a la dirección ejecutiva con criterio técnico, traduciendo problemas complejos en decisiones concretas y accionables.",
+          "Lideré las hojas de ruta de transformación digital de las plataformas de atención ciudadana y aseguré la entrega en tiempo y forma de cada versión.",
+          "Coordiné equipos técnicos, proveedores y áreas de gobierno, alineando prioridades con los objetivos de la conducción.",
+          "Asesoré a la dirección ejecutiva con criterio técnico, traduciendo problemas complejos en decisiones concretas.",
+        ],
+      },
+      {
+        role: "Desarrollador Full Stack y Líder Técnico",
+        org: "Freelance – Remoto",
+        dates: "Nov 2022 – Presente",
+        bullets: [
+          "Diseño y entrego productos web de punta a punta: relevamiento, presupuesto, arquitectura, desarrollo, despliegue y soporte.",
+          "Lideré la versión 2.0 de una plataforma educativa con pagos, autenticación, cupones y facturación electrónica ARCA, y diseñé un SaaS multi-tenant de gestión de stock (React, TypeScript, Express, PostgreSQL).",
         ],
       },
       {
@@ -80,7 +91,7 @@ export const cv = {
         org: "Work & Fun Ltd. – Buenos Aires",
         dates: "Mar 2017 – Mar 2020",
         bullets: [
-          "Lideré al equipo comercial hacia sus objetivos, superando los 2.000 programas vendidos, e impulsé iniciativas que generaron un crecimiento de ventas de alrededor del 15% entre 2017 y 2020.",
+          "Lideré al equipo comercial: más de 2.000 programas vendidos y un crecimiento de ventas de cerca del 15% entre 2017 y 2020.",
         ],
       },
     ],
@@ -114,15 +125,16 @@ export const cv = {
       "Políticas Públicas y Gestión de Proyectos – Universidad Siglo 21",
       "Productividad con IA – EducaciónIT",
     ],
-    languages: "Español: Nativo · Inglés: Profesional",
+    languages: "Español: Nativo  |  Inglés: Profesional",
   },
 
   en: {
-    title: "Tech Lead | Full Stack Developer | Project Manager | Product Owner",
+    title: "Digital Project Manager | Tech Lead | Software Developer",
     contact,
     headings: {
       summary: "Professional summary",
-      skills: "Technical skills",
+      projects: "Large-scale projects",
+      skills: "Skills",
       experience: "Professional experience",
       other: "Other experience",
       education: "Education",
@@ -130,43 +142,51 @@ export const cv = {
       languages: "Languages",
     },
     summary:
-      "Tech Lead and Full Stack Developer. At the Government of the City of Buenos Aires I planned and monitored software development projects, coordinated technical teams and stakeholders, and drove the digital transformation of platforms handling millions of requests. As a freelancer I design and deliver end-to-end web products: architecture, payments, authentication, electronic invoicing and production deployment. Hands-on with JavaScript, TypeScript, React, Node.js, Python and SQL, Scrum, AI integration and process automation.",
+      "Digital project leader with a technical background. For over two years I led the management of the citizen service platforms of the Government of the City of Buenos Aires (BA Colaborativa, virtual queues and appointments, enrollments), handling 6,500,000+ requests, 950,000 users and 4,850,000 people served across 90 sites. I coordinated technical teams, development vendors and government areas, set priorities and roadmaps, and controlled hours, deadlines and quality on every release. I also build end-to-end web products, so I speak the language of engineering teams.",
+    projects: [
+      ["BA Colaborativa", "6,500,000+ requests | 600+ active services", "The City's requests, complaints and help desks platform. Managed roadmap, releases and demand from government areas."],
+      ["Fila Cero & appointment systems", "4,850,000+ people served | 90 sites", "Virtual queues and appointments across hospitals, health centers and district offices."],
+      ["Enrollment platform", "70,000 enrollment programs", "Online enrollment for City summer camps, sports schools and venues."],
+      ["Education Single Help Desk", "Connectivity support for about 850 schools", "Ministry of Education help desks integrated into BA Colaborativa."],
+      ["Visión BA", "Service channel integration", "API orchestrator that powers conversational channels such as BOTI and BAX."],
+      ["AI-based vendor control", "15,000+ development hours classified", "Python pipeline that classifies vendor hours by project."],
+    ],
     skills: [
+      ["Project & Product Management", "Roadmaps, backlog prioritization, Scrum, Jira, vendor and stakeholder management, hours and budget control, effort estimation, risk management"],
       ["Frontend", "HTML5, CSS3, JavaScript, TypeScript, React, Vite, responsive design"],
       ["Backend", "Node.js, Express, Python, REST APIs, serverless, authentication, Mercado Pago, ARCA e-invoicing"],
       ["Databases", "SQL, PostgreSQL, MySQL, MongoDB, Prisma, Supabase, data modeling"],
-      ["DevOps & Tools", "Git, GitHub Actions, CI/CD, Netlify, hosting and deployment, cloud and on-premise architecture, QA"],
-      ["Project & Product Management", "Agile, Scrum, roadmaps, backlog prioritization, requirements gathering, risk and stakeholder management, budget control, effort estimation"],
+      ["DevOps & Quality", "Git, GitHub Actions, CI/CD, Netlify, development, QA, UAT and production environments"],
       ["AI & Automation", "AI integration, AI-driven productivity, process automation"],
       ["Other", "Unity, C#, WordPress, Elementor"],
     ],
     experience: [
       {
-        role: "Full Stack Developer & Technical Lead",
-        org: "Freelance / Dynova – Remote",
-        dates: "Nov 2022 – Present",
-        bullets: [
-          "Design and deliver end-to-end web products: discovery, estimates, architecture, development, deployment and support.",
-          "Led version 2.0 of an e-learning platform with payments (Mercado Pago), Supabase authentication, coupons and multi-issuer electronic invoicing (ARCA), validating every release in a separate staging environment.",
-          "Designed a multi-tenant inventory SaaS (React, TypeScript, Express, Prisma, PostgreSQL) with per-organization data isolation and append-only stock movements for full traceability.",
-        ],
-      },
-      {
-        role: "Deputy Operations Manager",
-        org: "Government of the City of Buenos Aires – Buenos Aires",
+        role: "Deputy Operations Manager, Digital Project Management & Support",
+        org: "Secretariat of Innovation and Digital Transformation, Government of the City of Buenos Aires",
         dates: "May 2026 – Dec 2026",
         bullets: [
-          "Planned, executed and monitored technology projects, coordinating technical teams, functional areas and stakeholders.",
-          "Oversaw technical follow-up on projects with direct impact on the government plan: development hours, delivery deadlines and technical requirements.",
+          "Managed the Secretariat's digital project portfolio: planning, delivery tracking and operational support for development teams and vendors.",
+          "Controlled development hours, deadlines and technical requirements on projects with direct impact on the government plan.",
         ],
       },
       {
         role: "Chief of Staff",
-        org: "Government of the City of Buenos Aires – Buenos Aires",
+        org: "Secretariat of Innovation and Digital Transformation, Government of the City of Buenos Aires",
         dates: "Aug 2024 – May 2026",
         bullets: [
-          "Led digital transformation roadmaps and ensured on-time delivery of high-impact programs: 6,500,000+ requests, 950,000 users, 600+ active services, 70,000 enrollment programs and 4,850,000+ users queued across 90 sites.",
+          "Led the digital transformation roadmaps of the citizen service platforms and ensured on-time delivery of every release.",
+          "Coordinated technical teams, vendors and government areas, aligning priorities with senior leadership objectives.",
           "Advised executive leadership with technical insight, translating complex problems into concrete, actionable decisions.",
+        ],
+      },
+      {
+        role: "Full Stack Developer & Technical Lead",
+        org: "Freelance – Remote",
+        dates: "Nov 2022 – Present",
+        bullets: [
+          "Design and deliver end-to-end web products: discovery, estimates, architecture, development, deployment and support.",
+          "Led version 2.0 of an e-learning platform with payments, authentication, coupons and ARCA electronic invoicing, and designed a multi-tenant inventory SaaS (React, TypeScript, Express, PostgreSQL).",
         ],
       },
       {
@@ -220,6 +240,6 @@ export const cv = {
       "Public Policy and Project Management – Universidad Siglo 21",
       "AI Productivity – EducaciónIT",
     ],
-    languages: "Spanish: Native · English: Professional",
+    languages: "Spanish: Native  |  English: Professional",
   },
 };

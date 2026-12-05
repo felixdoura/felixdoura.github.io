@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from "react";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
+import Impact from "./components/Impact";
 import Projects from "./components/Projects";
 import Principles from "./components/Principles";
 import Skills from "./components/Skills";
@@ -70,6 +71,7 @@ export default function App() {
       <Nav onPlay={openGame} />
       <main>
         <Hero onPlay={openGame} />
+        <Impact />
         <Projects />
         <Principles />
         <Skills />

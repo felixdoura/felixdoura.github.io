@@ -40,12 +40,27 @@ export default function CvPage() {
         <header className={s.header}>
           <h1 className={s.name}>Felix Doura</h1>
           <p className={s.title}>{d.title}</p>
-          <p className={s.contact}>{d.contact.join(" · ")}</p>
+          <p className={s.contact}>{d.contact.join("  |  ")}</p>
         </header>
 
         <section>
           <h2 className={s.h2}>{d.headings.summary}</h2>
           <p className={s.p}>{d.summary}</p>
+        </section>
+
+        <section>
+          <h2 className={s.h2}>{d.headings.projects}</h2>
+          <div className={s.projects}>
+            {d.projects.map(([name, metric, desc]) => (
+              <div key={name} className={s.project}>
+                <div className={s.projectHead}>
+                  <strong>{name}</strong>
+                  <span className={s.metric}>{metric}</span>
+                </div>
+                <p className={s.p}>{desc}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section>
@@ -72,26 +87,36 @@ export default function CvPage() {
 
         <section>
           <h2 className={s.h2}>{d.headings.other}</h2>
-          {d.other.map((j) => (
-            <Job key={j.role + j.dates} {...j}>
-              <p className={s.p}>{j.text}</p>
-            </Job>
-          ))}
-        </section>
-
-        <section>
-          <h2 className={s.h2}>{d.headings.education}</h2>
-          {d.education.map((e) => (
-            <Job key={e.title} role={e.title} org={e.org} dates={e.dates} />
-          ))}
-        </section>
-
-        <section>
-          <h2 className={s.h2}>{d.headings.certifications}</h2>
-          <ul className={s.ul}>
-            {d.certifications.map((c) => <li key={c}>{c}</li>)}
+          <ul className={s.compact}>
+            {d.other.map((j) => (
+              <li key={j.role + j.dates}>
+                <span>
+                  <strong>{j.role}</strong>, {j.org.split(" – ")[0]}
+                </span>
+                <span className={s.jobDates}>{j.dates}</span>
+              </li>
+            ))}
           </ul>
         </section>
+
+        <div className={s.twoCol}>
+          <section>
+            <h2 className={s.h2}>{d.headings.education}</h2>
+            {d.education.map((e) => (
+              <div key={e.title} className={s.edu}>
+                <strong>{e.title}</strong>
+                <div className={s.jobOrg}>{e.org} | {e.dates}</div>
+              </div>
+            ))}
+          </section>
+
+          <section>
+            <h2 className={s.h2}>{d.headings.certifications}</h2>
+            <ul className={s.ul}>
+              {d.certifications.map((c) => <li key={c}>{c}</li>)}
+            </ul>
+          </section>
+        </div>
 
         <section>
           <h2 className={s.h2}>{d.headings.languages}</h2>

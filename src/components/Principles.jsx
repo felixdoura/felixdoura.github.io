@@ -9,7 +9,7 @@ export default function Principles() {
   return (
     <section id="howIWork" className={styles.section}>
       <div className={styles.inner}>
-        <p className={styles.sectionLabel}>// 02</p>
+        <p className={styles.sectionLabel}>// 03</p>
         <h2 className={styles.sectionTitle}>{t.sections.howIWork}</h2>
         <ol className={s.list}>
           {principles.map((p, i) => (

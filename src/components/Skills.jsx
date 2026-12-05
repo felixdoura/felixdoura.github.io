@@ -9,7 +9,7 @@ export default function Skills() {
   return (
     <section id="stack" className={styles.section}>
       <div className={styles.inner}>
-        <p className={styles.sectionLabel}>// 03</p>
+        <p className={styles.sectionLabel}>// 04</p>
         <h2 className={styles.sectionTitle}>{t.sections.stack}</h2>
         <div className={s.grid}>
           {skills.map((group) => (

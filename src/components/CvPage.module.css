@@ -93,12 +93,56 @@
   letter-spacing: 0.04em;
   border-bottom: 1px solid #0b5f4c;
   padding-bottom: 2px;
-  margin: 14px 0 6px;
+  margin: 12px 0 5px;
   break-after: avoid;
 }
 
 .p {
   margin: 0;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+}
+
+.edu {
+  margin-bottom: 4px;
+}
+
+.compact {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.compact li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 22px;
+}
+
+.project {
+  break-inside: avoid;
+}
+
+.projectHead {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric {
+  font-weight: 700;
+  color: #0b5f4c;
+  font-size: 10pt;
 }
 
 .skills {
@@ -163,6 +207,12 @@
 }
 
 @media (max-width: 640px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+  .projects {
+    grid-template-columns: 1fr;
+  }
   .sheet {
     padding: 28px 20px;
   }

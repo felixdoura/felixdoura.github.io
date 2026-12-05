@@ -2,6 +2,7 @@
 export const ui = {
   en: {
     nav: {
+      impact: "impact",
       projects: "projects",
       howIWork: "how i work",
       stack: "stack",
@@ -19,11 +20,15 @@ export const ui = {
       playLink: "play a round",
     },
     sections: {
+      impact: "Large-scale management",
       projects: "Projects",
       howIWork: "How I work",
       stack: "Stack",
       timeline: "Path so far",
       contact: "Contact",
+    },
+    impact: {
+      intro: "For over two years I led the management of the City of Buenos Aires' citizen service platforms: roadmaps, releases, vendors and teams, on systems used by millions of people.",
     },
     projects: {
       decision: "The key decision",
@@ -36,11 +41,11 @@ export const ui = {
       source: "Source code",
     },
     shooter: {
-      kicker: "playable · unity webgl",
+      kicker: "playable // unity webgl",
       description: "An arcade shoot 'em up I built in Unity 6: six waves, seven enemy types, power-ups and a boss fight. It runs right here in the browser.",
       play: "Play",
       size: "~50 MB download, only when you hit play",
-      controls: "WASD / ARROWS move · SPACE / CLICK shoot · P pause",
+      controls: "WASD / ARROWS move  |  SPACE / CLICK shoot  |  P pause",
       desktopOnly: "Best played on a computer with a keyboard",
       loading: "loading game",
       error: "The game couldn't load. Check your connection and try again.",
@@ -78,7 +83,7 @@ export const ui = {
         again: "send another message",
         error: "The message couldn't be sent. Please try again or write to me by email or WhatsApp.",
       },
-      builtWith: "built with React · GitHub Pages",
+      builtWith: "built with React // GitHub Pages",
     },
     cvPage: {
       back: "← back to portfolio",
@@ -88,7 +93,7 @@ export const ui = {
     game: {
       title: "BUG HUNTER",
       intro: "Production is full of bugs. Clear as many as you can.",
-      controls: "← → or A D to move · fire is automatic · on mobile, drag",
+      controls: "← → or A D to move  |  fire is automatic  |  on mobile, drag",
       start: "Press SPACE or tap to start",
       score: "bugs fixed",
       lives: "lives",
@@ -100,6 +105,7 @@ export const ui = {
   },
   es: {
     nav: {
+      impact: "impacto",
       projects: "proyectos",
       howIWork: "cómo trabajo",
       stack: "stack",
@@ -117,11 +123,15 @@ export const ui = {
       playLink: "jugá una partida",
     },
     sections: {
+      impact: "Gestión a gran escala",
       projects: "Proyectos",
       howIWork: "Cómo trabajo",
       stack: "Stack",
       timeline: "Recorrido",
       contact: "Contacto",
+    },
+    impact: {
+      intro: "Durante más de dos años dirigí la gestión de las plataformas de atención ciudadana de la Ciudad de Buenos Aires: hojas de ruta, versiones, proveedores y equipos, sobre sistemas que usan millones de personas.",
     },
     projects: {
       decision: "La decisión clave",
@@ -134,11 +144,11 @@ export const ui = {
       source: "Código fuente",
     },
     shooter: {
-      kicker: "jugable · unity webgl",
+      kicker: "jugable // unity webgl",
       description: "Un shoot 'em up arcade que hice en Unity 6: seis oleadas, siete tipos de enemigos, power-ups y un jefe final. Corre acá mismo, en el navegador.",
       play: "Jugar",
       size: "Descarga de ~50 MB, solo cuando apretás jugar",
-      controls: "WASD / FLECHAS mover · ESPACIO / CLICK disparar · P pausa",
+      controls: "WASD / FLECHAS mover  |  ESPACIO / CLICK disparar  |  P pausa",
       desktopOnly: "Se juega mejor en una computadora con teclado",
       loading: "cargando juego",
       error: "No se pudo cargar el juego. Revisá tu conexión y probá de nuevo.",
@@ -176,7 +186,7 @@ export const ui = {
         again: "enviar otro mensaje",
         error: "No se pudo enviar el mensaje. Probá de nuevo o escribime por email o WhatsApp.",
       },
-      builtWith: "hecho con React · GitHub Pages",
+      builtWith: "hecho con React // GitHub Pages",
     },
     cvPage: {
       back: "← volver al portfolio",
@@ -186,7 +196,7 @@ export const ui = {
     game: {
       title: "BUG HUNTER",
       intro: "Producción está llena de bugs. Eliminá todos los que puedas.",
-      controls: "← → o A D para moverte · el disparo es automático · en el celu, arrastrá",
+      controls: "← → o A D para moverte  |  el disparo es automático  |  en el celu, arrastrá",
       start: "Apretá ESPACIO o tocá para empezar",
       score: "bugs resueltos",
       lives: "vidas",

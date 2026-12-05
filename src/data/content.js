@@ -28,10 +28,20 @@ export const personal = {
   roles: [
     "Tech Lead",
     "Full Stack Developer",
-    "Project Manager · Product Owner",
+    "Project Manager / Product Owner",
     { en: "Game Developer", es: "Desarrollador de Videojuegos" },
   ],
 };
+
+// Headline numbers for the Impact section (platforms managed at the
+// Government of the City of Buenos Aires).
+export const impactStats = [
+  { value: { en: "6.5M+", es: "6,5M+" }, label: { en: "requests handled", es: "solicitudes gestionadas" } },
+  { value: { en: "4.85M+", es: "4,85M+" }, label: { en: "people served in queues", es: "personas atendidas en filas" } },
+  { value: "950K", label: { en: "users", es: "usuarios" } },
+  { value: "600+", label: { en: "active services", es: "prestaciones activas" } },
+  { value: "90", label: { en: "service sites", es: "sedes de atención" } },
+];
 
 // "How I work": short principles, each backed by something real.
 export const principles = [

@@ -9,7 +9,7 @@ export default function Timeline() {
   return (
     <section id="timeline" className={styles.section}>
       <div className={styles.inner}>
-        <p className={styles.sectionLabel}>// 04</p>
+        <p className={styles.sectionLabel}>// 05</p>
         <h2 className={styles.sectionTitle}>{t.sections.timeline}</h2>
         <ul className={s.list}>
           {timeline.map((item, i) => (

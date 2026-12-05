@@ -38,7 +38,7 @@ function FeaturedCard({ project }) {
       <div className={s.cardHeader}>
         <span className={s.cardType}>
           {t.projectTypes[project.type] ?? project.type}
-          {project.status && <span className={s.cardStatus}> · {tr(project.status)}</span>}
+          {project.status && <span className={s.cardStatus}> // {tr(project.status)}</span>}
         </span>
         <div className={s.cardLinks}>
           {project.url && (
@@ -124,7 +124,7 @@ export default function Projects() {
   return (
     <section id="projects" className={styles.section}>
       <div className={styles.inner}>
-        <p className={styles.sectionLabel}>// 01</p>
+        <p className={styles.sectionLabel}>// 02</p>
         <h2 className={styles.sectionTitle}>{t.sections.projects}</h2>
 
         <div className={s.featuredGrid}>
