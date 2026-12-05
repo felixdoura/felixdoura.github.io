@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { projects as featured, personal, repoAllowlist } from "../data/content";
 import { useGithubRepos } from "../hooks/useGithubRepos";
 import { useLang } from "../i18n";
+import GameEmbed from "./GameEmbed";
 import styles from "./Section.module.css";
 import s from "./Projects.module.css";
 
@@ -129,6 +130,8 @@ export default function Projects() {
         <div className={s.featuredGrid}>
           {featured.map((p) => <FeaturedCard key={p.name} project={p} />)}
         </div>
+
+        <GameEmbed />
 
         <div className={s.filterRow}>
           <span className={s.filterLabel}>{t.projects.allRepos}</span>
