@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.c7455d36.css",
-    "main.js": "/static/js/main.95a8ca6f.js",
+    "main.js": "/static/js/main.aa93f1e4.js",
     "static/media/bai-jamjuree-latin-400-italic.woff": "/static/media/bai-jamjuree-latin-400-italic.1fe2bd937f2f78274ee4.woff",
     "static/media/bai-jamjuree-latin-500-normal.woff": "/static/media/bai-jamjuree-latin-500-normal.2818c44d7b81a4813e91.woff",
     "static/media/bai-jamjuree-latin-600-normal.woff": "/static/media/bai-jamjuree-latin-600-normal.e8a1f5a44ded999c4267.woff",
@@ -72,10 +72,10 @@
     "static/media/martian-mono-cyrillic-ext-400-normal.woff2": "/static/media/martian-mono-cyrillic-ext-400-normal.9e6612d3c319166837a4.woff2",
     "index.html": "/index.html",
     "main.c7455d36.css.map": "/static/css/main.c7455d36.css.map",
-    "main.95a8ca6f.js.map": "/static/js/main.95a8ca6f.js.map"
+    "main.aa93f1e4.js.map": "/static/js/main.aa93f1e4.js.map"
   },
   "entrypoints": [
     "static/css/main.c7455d36.css",
-    "static/js/main.95a8ca6f.js"
+    "static/js/main.aa93f1e4.js"
   ]
 }
