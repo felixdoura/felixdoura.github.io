@@ -12,6 +12,10 @@ const REPO_URL = "https://github.com/felixdoura/space-shooter";
 
 let loaderPromise = null;
 
+// iPhone Safari has no Fullscreen API for pages, so the button is hidden there.
+const canFullscreen =
+  typeof document !== "undefined" && !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+
 function loadUnityLoader() {
   if (window.createUnityInstance) return Promise.resolve();
   if (loaderPromise) return loaderPromise;
@@ -91,7 +95,9 @@ export default function GameEmbed() {
         <div className={s.actions}>
           {state === "running" && (
             <>
-              <button className={s.ghostBtn} onClick={fullscreen}>{g.fullscreen}</button>
+              {canFullscreen && (
+                <button className={s.ghostBtn} onClick={fullscreen}>{g.fullscreen}</button>
+              )}
               <button className={s.ghostBtn} onClick={stop}>{g.close}</button>
             </>
           )}
@@ -118,7 +124,8 @@ export default function GameEmbed() {
                 <button className={s.playBtn} onClick={start}>▶ {g.play}</button>
                 <span className={s.hint}>{g.size}</span>
                 <span className={s.controls}>{g.controls}</span>
-                <span className={s.mobile}>{g.desktopOnly}</span>
+                <span className={s.touchControls}>{g.touchControls}</span>
+                <span className={s.mobile}>{g.dataWarning}</span>
               </>
             )}
             {state === "loading" && (
